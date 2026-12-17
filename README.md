@@ -4,6 +4,7 @@
 KIC AI 에이전트 공모전 예선 기획서(팀 MVPY-KIC)의 코드와 실행 기록을 담았습니다.
 
 - 공개 화면: https://ibkr.gogumalab.co.kr/kic-ask.html
+- 받은 그대로 돌리기: `python -X utf8 agent/chainshift_day.py 2026-10-22` (망 연결 · API 키 없이 기록을 재생합니다)
 - 대상: 한국투자공사가 미국 공시(13F)로 공개한 보유 가운데 AI 데이터센터 밸류체인 58종목
 - 받은 그대로 다시 돌릴 수 있습니다. 망 연결과 API 키가 필요 없습니다.
 
